@@ -74,8 +74,6 @@ A IA no modo **Difícil** implementa o algoritmo **Minimax com poda Alpha-Beta**
 
 ## 📸 Capturas de Tela
 
-> **Nota**: As imagens abaixo são placeholders. Substitua por capturas reais do seu jogo rodando!
-
 <div align="center">
 
 ### 🏠 Tela Inicial — Menu Principal
@@ -109,26 +107,29 @@ A IA no modo **Difícil** implementa o algoritmo **Minimax com poda Alpha-Beta**
 ---
 
 ### 🤖 Tela de Jogo — Jogador vs IA
-![Tela Jogo IA](docs/screenshots/tela_jogo_ia.png)
-*Mesma interface, mostra dificuldade da IA no placar ("Melhor de 5 | DIFICIL")*
+![Tela Jogo IA](docs/screenshots/tela_jogo_pvp.png)
+*Interface similar ao PvP — no modo IA o placar exibe a dificuldade (ex: "Melhor de 5 | DIFICIL")*
 
 ---
 
 ### 🏆 Fim de Rodada
 ![Fim de Rodada](docs/screenshots/fim_rodada.png)
-*Mostra vencedor da rodada + placar acumulado da série*
+*Mostra vencedor da rodada + placar acumulado da série*  
+⚠️ *Placeholder — capture uma rodada finalizada para substituir*
 
 ---
 
 ### ⚔️ Partida Decisiva (Sudden Death)
 ![Partida Decisiva](docs/screenshots/partida_decisiva.png)
-*Oferecida quando a série empata — mantém placar, zera empates, joga até haver vencedor*
+*Oferecida quando a série empata — mantém placar, zera empates, joga até haver vencedor*  
+⚠️ *Placeholder — capture o dialog de sudden death para substituir*
 
 ---
 
 ### 🏁 Fim de Série
 ![Fim de Série](docs/screenshots/fim_serie.png)
-*Vencedor final, placar completo, motivo (maioria absoluta, vantagem matemática, partidas esgotadas), opções de continuar*
+*Vencedor final, placar completo, motivo (maioria absoluta, vantagem matemática, partidas esgotadas), opções de continuar*  
+⚠️ *Placeholder — capture o dialog de fim de série para substituir*
 
 ---
 
@@ -137,6 +138,10 @@ A IA no modo **Difícil** implementa o algoritmo **Minimax com poda Alpha-Beta**
 *Link clicável para o GitHub do autor (CC-UNIPE-MARLONRN)*
 
 </div>
+
+> **Legenda**: ✅ = Captura real adicionada | ⚠️ = Placeholder (ainda não capturado)
+> - ✅ **menu_principal.png**, **selecao_modo.png**, **selecao_dificuldade.png**, **tipo_partida.png**, **tela_jogo_pvp.png**, **creditos.png**
+> - ⚠️ **fim_rodada.png**, **partida_decisiva.png**, **fim_serie.png** — *adicione futuramente se desejar*
 
 ---
 
@@ -402,7 +407,7 @@ Este projeto está licenciado sob a **Licença MIT** — veja o arquivo [LICENSE
 **Marlon Rodrigues**  
 🎓 Estudante — UNIPE  
 🔗 [GitHub: @CC-UNIPE-MARLONRN](https://github.com/CC-UNIPE-MARLONRN)  
-📧 [LinkedIn](https://linkedin.com/in/marlon-rodrigues) *(adicione se quiser)*
+💼 [LinkedIn: Marlon Rufino do Nascimento](https://www.linkedin.com/in/marlon-rufino-do-nascimento-15908432b/)
 
 ---
 
