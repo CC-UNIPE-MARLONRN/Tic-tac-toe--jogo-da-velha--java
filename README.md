@@ -388,7 +388,7 @@ Este projeto está licenciado sob a **Licença MIT** — veja o arquivo [LICENSE
 
 ## 👨‍💻 Autor
 
-**Marlon Rodrigues**  
+**Marlon Rufino**  
 🎓 Estudante — UNIPE  
 🔗 [GitHub: @CC-UNIPE-MARLONRN](https://github.com/CC-UNIPE-MARLONRN)  
 💼 [LinkedIn: Marlon Rufino do Nascimento](https://www.linkedin.com/in/marlon-rufino-do-nascimento-15908432b/)
@@ -407,7 +407,7 @@ Se este projeto te ajudou ou você gostou, **deixe uma ⭐ no GitHub**!
 
 <div align="center">
 
-**Feito com ☕ e 💻 por Marlon Rodrigues**
+**Feito com ☕ e 💻 por Marlon Rufino**
 
 *Jogo da Velha Moderno — Porque o clássico merece uma versão 2.0*
 
