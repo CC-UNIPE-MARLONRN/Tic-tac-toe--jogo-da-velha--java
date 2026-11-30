@@ -78,70 +78,54 @@ A IA no modo **Difícil** implementa o algoritmo **Minimax com poda Alpha-Beta**
 
 ### 🏠 Tela Inicial — Menu Principal
 ![Menu Principal](docs/screenshots/menu_principal.png)
+
 *Menu principal com logo, botões "Jogar" e "Créditos" (link para GitHub)*
 
 ---
 
 ### 🎮 Seleção de Modo de Jogo
 ![Seleção de Modo](docs/screenshots/selecao_modo.png)
+
 *Escolha entre "Jogar com IA" ou "Jogar com amigo"*
 
 ---
 
 ### 🤖 Seleção de Dificuldade (Modo IA)
 ![Seleção Dificuldade](docs/screenshots/selecao_dificuldade.png)
+
 *Três níveis: Fácil, Médio, Difícil (padrão)*
 
 ---
 
 ### ⚙️ Seleção do Tipo de Partida
 ![Tipo de Partida](docs/screenshots/tipo_partida.png)
+
 *Melhor de 3, 5, 7 ou Personalizado (número ímpar)*
 
 ---
 
 ### 🎯 Tela de Jogo — Jogador vs Jogador
 ![Tela Jogo PvP](docs/screenshots/tela_jogo_pvp.png)
+
 *Tabuleiro 3x3, placar lateral (X vs O), indicador de vez, tipo de partida, botões Reiniciar/Menu*
 
 ---
 
 ### 🤖 Tela de Jogo — Jogador vs IA
 ![Tela Jogo IA](docs/screenshots/tela_jogo_pvp.png)
+
 *Interface similar ao PvP — no modo IA o placar exibe a dificuldade (ex: "Melhor de 5 | DIFICIL")*
-
----
-
-### 🏆 Fim de Rodada
-![Fim de Rodada](docs/screenshots/fim_rodada.png)
-*Mostra vencedor da rodada + placar acumulado da série*  
-⚠️ *Placeholder — capture uma rodada finalizada para substituir*
-
----
-
-### ⚔️ Partida Decisiva (Sudden Death)
-![Partida Decisiva](docs/screenshots/partida_decisiva.png)
-*Oferecida quando a série empata — mantém placar, zera empates, joga até haver vencedor*  
-⚠️ *Placeholder — capture o dialog de sudden death para substituir*
-
----
-
-### 🏁 Fim de Série
-![Fim de Série](docs/screenshots/fim_serie.png)
-*Vencedor final, placar completo, motivo (maioria absoluta, vantagem matemática, partidas esgotadas), opções de continuar*  
-⚠️ *Placeholder — capture o dialog de fim de série para substituir*
 
 ---
 
 ### 👤 Créditos
 ![Créditos](docs/screenshots/creditos.png)
+
 *Link clicável para o GitHub do autor (CC-UNIPE-MARLONRN)*
 
 </div>
 
-> **Legenda**: ✅ = Captura real adicionada | ⚠️ = Placeholder (ainda não capturado)
-> - ✅ **menu_principal.png**, **selecao_modo.png**, **selecao_dificuldade.png**, **tipo_partida.png**, **tela_jogo_pvp.png**, **creditos.png**
-> - ⚠️ **fim_rodada.png**, **partida_decisiva.png**, **fim_serie.png** — *adicione futuramente se desejar*
+> **Nota**: As capturas de **Fim de Rodada**, **Partida Decisiva (Sudden Death)** e **Fim de Série** serão adicionadas futuramente.
 
 ---
 
